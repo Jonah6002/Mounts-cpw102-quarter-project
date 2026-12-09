@@ -1,5 +1,7 @@
 # [Project name]
 
+# Math Tutor
+
 ## Project description
 
 Describe what your project does and who it helps.
